@@ -451,6 +451,48 @@ a {
   display: none;
 }
 
+/* Honors Table */
+.honors-table {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.honors-row {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: baseline;
+  gap: 14px;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.honors-row:last-child {
+  border-bottom: none;
+}
+
+.honors-idx {
+  font-size: 0.76rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.honors-name {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+.honors-award {
+  font-size: 0.76rem;
+  color: var(--muted);
+  background: var(--tag-bg);
+  padding: 2px 8px;
+  border-radius: 3px;
+  text-align: right;
+}
+
 /* Stack Table */
 .stack-table {
   border: 1px solid var(--border);
@@ -519,6 +561,14 @@ a {
   .stack-row {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+  .honors-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .honors-award {
+    justify-self: start;
+    text-align: left;
   }
   .nav > a {
     display: none;
