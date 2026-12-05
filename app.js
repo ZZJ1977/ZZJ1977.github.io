@@ -189,7 +189,7 @@
         ]
       },
       stack: 'Next.js 15 · React 19 · TypeScript · FastAPI · PostgreSQL 18 · Redis · Celery · Docker · Playwright',
-      repo: 'https://github.com/ZZJ1977/groupproof',
+      repo: null,
       live: 'https://groupproof-production-production.up.railway.app'
     },
     {
@@ -242,7 +242,7 @@
         ]
       },
       stack: 'Python · FastAPI · SQLite · AkShare · Pandas · scikit-learn · Docker',
-      repo: 'https://github.com/ZZJ1977/fund-ranking-system'
+      repo: null
     },
     {
       id: 'lumina-ai',
@@ -502,7 +502,7 @@
         ]
       },
       stack: 'Linux 6.1.25 · QEMU · GDB · Python · C · ViewCL / ViewQL · HTML',
-      repo: 'https://github.com/ZZJ1977/visualinux-replication'
+      repo: null
     },
     {
       id: 'pert-analyzer',
