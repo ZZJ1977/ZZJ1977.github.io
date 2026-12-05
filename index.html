@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zijie Zhuo (ZZJ1977) — Research &amp; Engineering</title>
+  <meta name="description" content="Personal homepage of Zijie Zhuo (卓子杰) — Explainable AI, Quantitative Research, and Full-Stack AI Systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem('zzj-theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Zijie Zhuo</span>
+        <span class="brand-handle font-mono">@ZZJ1977</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#focus" data-i18n="nav.focus">Focus</a>
+        <a href="#work" data-i18n="nav.work">Selected Work</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <div class="nav-controls">
+          <button id="lang-toggle" class="icon-btn font-mono" type="button" aria-label="Switch language">中文</button>
+          <button id="theme-toggle" class="icon-btn font-mono" type="button" aria-label="Toggle color theme">Dark</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-kicker font-mono" data-i18n="hero.kicker">MACAU UNIVERSITY OF SCIENCE AND TECHNOLOGY · UNDERGRADUATE</div>
+      <h1 class="hero-title">
+        <span>Zijie Zhuo</span>
+        <span class="hero-zh">卓子杰</span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero.lead">
+        Working at the intersection of <strong>Explainable AI (XAI)</strong>, <strong>Quantitative Research</strong>, and <strong>Full-Stack AI Systems</strong>. I build reproducible research pipelines and production software, with an emphasis on statistical rigor, causal auditing, and reporting honest empirical boundaries.
+      </p>
+      <div class="hero-links font-mono">
+        <a href="https://github.com/ZZJ1977" target="_blank" rel="noopener noreferrer" class="link-pill">GitHub ↗</a>
+        <a href="https://github.com/ZZJ1977/portfolio" target="_blank" rel="noopener noreferrer" class="link-pill" data-i18n="hero.portfolio">Portfolio Demos ↗</a>
+        <a href="https://github.com/ZZJ1977/groupproof" target="_blank" rel="noopener noreferrer" class="link-pill">GroupProof ↗</a>
+        <a href="https://github.com/ZZJ1977/fund-ranking-system" target="_blank" rel="noopener noreferrer" class="link-pill">Fund Ranking ↗</a>
+      </div>
+    </section>
+
+    <!-- Focus Areas -->
+    <section id="focus" class="section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="focus.title">Research &amp; Engineering Focus</h2>
+        <span class="section-meta font-mono" data-i18n="focus.meta">03 DOMAINS</span>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-item">
+          <div class="focus-num font-mono">01</div>
+          <h3 data-i18n="focus.xai.title">Explainable AI &amp; Sampling</h3>
+          <p data-i18n="focus.xai.desc">Variance reduction and statistical bounds for Shapley value estimation, model-aware background stratification, and regime-dependent applicability auditing.</p>
+        </article>
+        <article class="focus-item">
+          <div class="focus-num font-mono">02</div>
+          <h3 data-i18n="focus.quant.title">Quantitative &amp; Financial Research</h3>
+          <p data-i18n="focus.quant.desc">Institutional execution simulation, look-ahead bias auditing, clustered bootstrap stress-testing, and walk-forward risk–return evaluation on real market data.</p>
+        </article>
+        <article class="focus-item">
+          <div class="focus-num font-mono">03</div>
+          <h3 data-i18n="focus.eng.title">AI Systems &amp; Data Engineering</h3>
+          <p data-i18n="focus.eng.desc">Production full-stack platforms, streaming LLM orchestration, sharded analytics backends, async media pipelines, and automated verification workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="work.title">Selected Research &amp; Projects</h2>
+        <span id="project-count" class="section-meta font-mono">13 ITEMS</span>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+        <button class="filter-btn" data-filter="research" role="tab" aria-selected="false" data-i18n="filter.research">Research &amp; XAI</button>
+        <button class="filter-btn" data-filter="quant" role="tab" aria-selected="false" data-i18n="filter.quant">Quant &amp; Data</button>
+        <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false" data-i18n="filter.fullstack">AI Systems &amp; Full-Stack</button>
+        <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false" data-i18n="filter.systems">Tools &amp; Systems</button>
+      </div>
+
+      <div id="project-list" class="project-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="stack.title">Technical Stack</h2>
+        <span class="section-meta font-mono" data-i18n="stack.meta">TOOLS &amp; RUNTIME</span>
+      </div>
+      <div class="stack-table">
+        <div class="stack-row">
+          <div class="stack-label font-mono" data-i18n="stack.lang">Languages</div>
+          <div class="stack-val">Python, TypeScript, JavaScript, C++, SQL, RISC-V Assembly</div>
+        </div>
+        <div class="stack-row">
+          <div class="stack-label font-mono" data-i18n="stack.ml">ML / XAI / Quant</div>
+          <div class="stack-val">PyTorch, scikit-learn, SHAP, LIME, NumPy, Pandas, SciPy, OpenCV, AkShare, LaTeX</div>
+        </div>
+        <div class="stack-row">
+          <div class="stack-label font-mono" data-i18n="stack.backend">Backend &amp; Data</div>
+          <div class="stack-val">FastAPI, SQLAlchemy, Alembic, PostgreSQL, MySQL, Redis, SQLite (WAL), FFmpeg, Playwright</div>
+        </div>
+        <div class="stack-row">
+          <div class="stack-label font-mono" data-i18n="stack.frontend">Frontend &amp; Infra</div>
+          <div class="stack-val">Next.js, React, Vite, ECharts, PySide6, Docker, GitHub Actions, Railway, Cloudflare R2 / Workers</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="font-mono">© 2026 Zijie Zhuo · <a href="https://github.com/ZZJ1977" target="_blank" rel="noopener noreferrer">github.com/ZZJ1977</a></span>
+      <span class="font-mono" data-i18n="footer.updated">Updated 2026-12</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
