@@ -218,7 +218,7 @@
         ]
       },
       tech: ['Next.js 15', 'React 19', 'TypeScript', 'FastAPI', 'PG18 pgvector', 'Redis', 'Celery', 'Playwright', 'Railway'],
-      repo: 'https://github.com/ZZJ1977/groupproof',
+      repo: null,
       live: 'https://groupproof-production-production.up.railway.app',
       expanded: true
     },
@@ -285,7 +285,7 @@
         ]
       },
       tech: ['Python', 'FastAPI', 'SQLite', 'AkShare', 'Pandas', 'scikit-learn'],
-      repo: 'https://github.com/ZZJ1977/fund-ranking-system',
+      repo: null,
       expanded: false
     },
     {
@@ -587,7 +587,7 @@
         ]
       },
       tech: ['Linux 6.1.25', 'QEMU', 'GDB', 'ViewCL / ViewQL', 'Python', 'C'],
-      repo: 'https://github.com/ZZJ1977/visualinux-replication',
+      repo: null,
       expanded: false
     },
     {
