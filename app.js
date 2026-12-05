@@ -56,6 +56,34 @@
 
   const RESEARCH = [
     {
+      id: 'ieee-eeps-microgrid',
+      year: '2026',
+      meta: {
+        en: 'Zijie Zhuo*, Shuchang Wang, Yuantai Zheng · 2026 IEEE-EEPS (First & Corresponding Author)',
+        zh: '卓子杰*、王舒畅、郑元泰 · 2026 IEEE-EEPS（第一作者兼通讯作者）'
+      },
+      title: {
+        en: 'Machine Learning-Assisted Selective Re-Optimization for PV-Battery Microgrid Energy Management',
+        zh: '基于机器学习辅助选择性重优化的光储微电网能量管理'
+      },
+      desc: {
+        en: 'Proposes a one-sided ExtraTrees value-prediction gate trained on exact same-information-set KEEP/REVISE scenario-CVaR comparisons to skip low-value intraday evaluations while keeping the exact constrained LP optimizer solely responsible for schedule revisions. Across 92 held-out days (276 issues), it skips 13.0% of exact evaluations (72 LP solves) with 3 false skips and +0.031% operating cost.',
+        zh: '提出面向光储微电网能量管理的单边选择性重优化框架：以同信息集 KEEP/REVISE 场景 CVaR 精确对比构造重优化价值标签，由 ExtraTrees 门控跳过低价值日内评估，其余事件回退至精确线性规划求解器（学习模型从不直接生成调度方案）。在 92 天留出测试（276 次评估）中跳过 13.0% 精确评估（减少 72 次 LP 求解），误跳 3 次，运行成本变化 +0.031%。'
+      },
+      bullets: {
+        en: [
+          'Uses strict chronological separation (Feb–Aug 2025 development, Sep threshold calibration, Oct–Dec untouched closed-loop test) over 144 ten-minute intervals/day with 12 causal residual scenarios and 0.90-level emergency-cost CVaR.',
+          'Reports honest operational boundaries: emergency energy rises by +1.75% (daily cost-difference block-bootstrap 95% CIs cross zero), solver-call reduction does not yield wall-clock speedup on small LPs (48.47 s vs. 49.31 s), and cross-site/cross-year generalization remains open.'
+        ],
+        zh: [
+          '采用严格时间顺序划分（2025 年 2–8 月开发、9 月单边阈值校准、10–12 月闭环留出测试），按每日 144 个 10 分钟时段、12 条因果残差场景与 0.90 置信水平应急成本 CVaR 建模。',
+          '如实报告边界：应急购电增加 +1.75%（逐日成本差移动块 Bootstrap 95% 置信区间跨零），小规模 LP 下求解次数减少未转化为墙钟时间加速（48.47 s vs. 49.31 s），跨站点与跨年泛化仍为开放问题。'
+        ]
+      },
+      stack: 'Python · Linear Programming · Scenario-CVaR · ExtraTrees · Closed-Loop Simulation · LaTeX',
+      expanded: false
+    },
+    {
       id: 'dual-calscale-signedz',
       year: '2026',
       meta: {
