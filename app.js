@@ -143,12 +143,12 @@
       id: 'mass-shap',
       year: '2026',
       meta: {
-        en: 'Independent Research · Explainable Machine Learning (XAI)',
-        zh: '独立研究 · 可解释机器学习（XAI）'
+        en: 'First Author (faculty advisor as corresponding author) · Submitted to Knowledge and Information Systems (KAIS)',
+        zh: '第一作者（导师通讯）· 投稿 Knowledge and Information Systems (KAIS)'
       },
       title: {
-        en: 'MASS: Model-Aware Stratified Background Sampling for Monte Carlo SHAP',
-        zh: 'MASS：面向蒙特卡洛 SHAP 估计的模型感知分层背景采样'
+        en: 'Model-Induced Kernel Stratification and Per-Row Resampling for Background-Averaged Monte Carlo Shapley Estimation (MASS)',
+        zh: '基于模型诱导核分层与逐行重抽样的背景平均蒙特卡洛 Shapley 值估计（MASS）'
       },
       desc: {
         en: 'Unifies background compression and stratified resampling through a model-induced kernel k_φ(b, b\'), achieving 0.52 / 0.44 / 0.49× median noise-corrected relative MSE across 40 tabular datasets (0.54 / 0.41 / 0.45× on 32 confirmation sets) under equal call budgets.',
